@@ -36,6 +36,9 @@
 - Cleaner empty states on operations desk
 - Marketplace default stock increased for live use
 
+## Green path lines
+- Public /sleeve sleeve line — 4 ward lines (Gachibowli, Madhapur, Kondapur, Manikonda), dry school/house/PE/spare sleeve rules, no self-credit for a damp monsoon cuff. Wired into routeTree, home ward collection cards, and submit hint.
+
 ## How to use
 1. Sign in as admin (9948499744).
 2. Have households register from the public sign-up form.
