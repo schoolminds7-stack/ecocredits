@@ -58,12 +58,15 @@ function Dashboard() {
       <section>
         <h2 className="mb-3 font-display text-xl">Ward collection lines</h2>
         <p className="mb-3 text-sm text-muted">Dry items for the green path. Staff accept on the shade scale — no self-credit for monsoon damp.</p>
-        <div className="grid gap-2 sm:grid-cols-4">
+        <div className="grid gap-2 sm:grid-cols-3">
           <Link to="/collar" className="block rounded-[var(--radius-lg)] border border-border bg-surface p-3 text-sm">
             <Shirt className="mb-1 size-4 text-primary" /> Collar line
           </Link>
           <Link to="/placket" className="block rounded-[var(--radius-lg)] border border-border bg-surface p-3 text-sm">
             <Shirt className="mb-1 size-4 text-primary" /> Placket line
+          </Link>
+          <Link to="/sleeve" className="block rounded-[var(--radius-lg)] border border-border bg-surface p-3 text-sm">
+            <Shirt className="mb-1 size-4 text-primary" /> Sleeve line
           </Link>
           <Link to="/floss" className="block rounded-[var(--radius-lg)] border border-border bg-surface p-3 text-sm">
             <Sparkles className="mb-1 size-4 text-primary" /> Floss line
