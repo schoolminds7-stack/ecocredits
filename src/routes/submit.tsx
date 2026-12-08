@@ -61,13 +61,14 @@ function SubmitWaste() {
         <h1 className="font-display text-3xl font-medium">Submit waste</h1>
         <p className="mt-1 max-w-xl text-sm leading-relaxed text-muted">
           Choose material and estimated weight. Collection staff verify the load,
-          apply the quality grade, and credit your wallet. Dry collars, plackets, floss, and jugs go to their ward lines first.
+          apply the quality grade, and credit your wallet. Dry collars, plackets, sleeves, floss, and jugs go to their ward lines first.
         </p>
       </header>
 
       <p className="text-sm text-muted">
         See the <Link to="/collar" className="text-primary hover:underline">collar line</Link>,{" "}
         <Link to="/placket" className="text-primary hover:underline">placket line</Link>,{" "}
+        <Link to="/sleeve" className="text-primary hover:underline">sleeve line</Link>,{" "}
         <Link to="/floss" className="text-primary hover:underline">floss line</Link>, or{" "}
         <Link to="/jug" className="text-primary hover:underline">jug line</Link> for dry school and household items.
       </p>
