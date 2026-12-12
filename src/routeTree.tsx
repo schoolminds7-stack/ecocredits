@@ -12,6 +12,7 @@ import { Route as JugRoute } from "./routes/jug";
 import { Route as CollarRoute } from "./routes/collar";
 import { Route as PlacketRoute } from "./routes/placket";
 import { Route as SleeveRoute } from "./routes/sleeve";
+import { Route as HemRoute } from "./routes/hem";
 
 export const routeTree = rootRoute.addChildren([
   IndexRoute,
@@ -27,4 +28,5 @@ export const routeTree = rootRoute.addChildren([
   CollarRoute,
   PlacketRoute,
   SleeveRoute,
+  HemRoute,
 ]);

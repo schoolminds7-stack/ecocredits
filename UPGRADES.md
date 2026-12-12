@@ -38,6 +38,7 @@
 
 ## Green path lines
 - Public /sleeve sleeve line — 4 ward lines (Gachibowli, Madhapur, Kondapur, Manikonda), dry school/house/PE/spare sleeve rules, no self-credit for a damp monsoon cuff. Wired into routeTree, home ward collection cards, and submit hint.
+- Public /hem hem line — 4 ward lines (Gachibowli, Madhapur, Kondapur, Manikonda), dry school/house/PE/spare hem rules, no self-credit for a damp monsoon edge. Wired into routeTree, home ward collection cards, and submit hint.
 
 ## How to use
 1. Sign in as admin (9948499744).

@@ -68,6 +68,9 @@ function Dashboard() {
           <Link to="/sleeve" className="block rounded-[var(--radius-lg)] border border-border bg-surface p-3 text-sm">
             <Shirt className="mb-1 size-4 text-primary" /> Sleeve line
           </Link>
+          <Link to="/hem" className="block rounded-[var(--radius-lg)] border border-border bg-surface p-3 text-sm">
+            <Shirt className="mb-1 size-4 text-primary" /> Hem line
+          </Link>
           <Link to="/floss" className="block rounded-[var(--radius-lg)] border border-border bg-surface p-3 text-sm">
             <Sparkles className="mb-1 size-4 text-primary" /> Floss line
           </Link>
